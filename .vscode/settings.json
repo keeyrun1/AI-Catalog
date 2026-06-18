@@ -1,0 +1,8 @@
+{
+  // Enable agent picker dropdown for Copilot Chat (best-effort key)
+  "github.copilot-chat.experimental.agentPicker": true,
+  "github.copilot-chat.enable": true
+}
+{
+    "github.copilot.chat.codesearch.enabled": true
+}
